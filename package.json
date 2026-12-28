@@ -1,0 +1,67 @@
+{
+  "name": "agh-builtin-browser",
+  "version": "0.1.0",
+  "description": "Browser automation tools and an agent skill for driving a local Chrome or Edge over the DevTools protocol: owned tabs, stable refs, trusted input, network and console capture, batched steps and readable failures when no endpoint is reachable.",
+  "type": "module",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib/",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "browser",
+    "cdp",
+    "devtools-protocol",
+    "automation",
+    "sidebar-browser"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0",
+    "node": ">=24.10"
+  },
+  "agnes": {
+    "metadata": {
+      "displayName": "Built-in Browser",
+      "summary": "Drive a local Chrome or Edge over the DevTools protocol with owned tabs, stable refs, trusted input and verifiable actions.",
+      "description": "Drive a local Chrome or Edge over the DevTools protocol with owned tabs, stable refs, trusted input and verifiable actions.",
+      "locales": {
+        "zh-CN": {
+          "displayName": "内置浏览器",
+          "summary": "通过 DevTools 协议驱动本地 Chrome 或 Edge：专属标签页、稳定 ref、可信输入与可验证的操作结果。",
+          "description": "通过 DevTools 协议驱动本地 Chrome 或 Edge：专属标签页、稳定 ref、可信输入与可验证的操作结果。"
+        }
+      }
+    },
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "id": "ext:agh-builtin-browser/main",
+        "inject": [
+          "tools",
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Built-in Browser",
+          "summary": "Drive a local Chrome or Edge over the DevTools protocol with owned tabs, stable refs, trusted input and verifiable actions.",
+          "description": "Drive a local Chrome or Edge over the DevTools protocol with owned tabs, stable refs, trusted input and verifiable actions.",
+          "locales": {
+            "zh-CN": {
+              "displayName": "内置浏览器",
+              "summary": "通过 DevTools 协议驱动本地 Chrome 或 Edge：专属标签页、稳定 ref、可信输入与可验证的操作结果。",
+              "description": "通过 DevTools 协议驱动本地 Chrome 或 Edge：专属标签页、稳定 ref、可信输入与可验证的操作结果。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ]
+  }
+}
