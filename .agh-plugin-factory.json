@@ -1,0 +1,8 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "phase": "initializing",
+  "packageName": "agh-builtin-browser",
+  "canonicalId": "npm:dsh-builtin-browser@2.0.0-alpha.1",
+  "sourceDigest": "sha256:abc036e8b8d8f553db6ec1f005f0046ec6c16d04e702e58dc68a1fa789c49afc",
+  "candidateDigest": "sha256:6168b76f1e78556346577844cafb50abd8609bce404ed35454cb8c93eb657539"
+}
